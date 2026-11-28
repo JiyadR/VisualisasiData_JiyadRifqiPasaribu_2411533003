@@ -1,0 +1,10 @@
+# Bahari Bakar Dashboard — install di virtual environment
+# python -m venv .venv && source .venv/bin/activate (Linux/Mac)
+# .venv\Scripts\activate (Windows) lalu: pip install -r requirements.txt
+pandas==2.1.4
+numpy==1.26.4
+matplotlib==3.6.3
+seaborn==0.13.2
+plotly==5.15.0
+streamlit==1.67.0
+wordcloud==1.9.6

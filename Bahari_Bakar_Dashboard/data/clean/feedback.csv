@@ -1,0 +1,301 @@
+feedback_id,order_id,rating,ulasan,tanggal
+F001,O1110,5,lobster bakar istimewa recommended,2026-11-20
+F002,O1049,3,boleh dicoba tapi pelayanan oke,2026-11-12
+F003,O1711,5,pelayanan ramah recommended,2026-11-19
+F004,O1336,5,pelayanan ramah mantap,2026-11-12
+F005,O1213,4,udang bakar madu enak recommended,2026-11-14
+F006,O1603,4,pelayanan ramah sangat memuaskan,2026-11-17
+F007,O1516,5,nasi liwet gurih bakal balik lagi,2026-11-17
+F008,O1771,4,kepiting saus padang mantap bakal balik lagi,2026-11-20
+F009,O1138,4,ikan kakap bakar segar recommended,2026-11-10
+F010,O1309,4,ikan kakap bakar segar sangat memuaskan,2026-11-16
+F011,O1020,4,nasi liwet gurih bakal balik lagi,2026-11-10
+F012,O1560,5,pelayanan ramah sangat memuaskan,2026-11-22
+F013,O1606,4,udang bakar madu enak mantap,2026-11-15
+F014,O1312,4,pelayanan ramah sangat memuaskan,2026-11-16
+F015,O1414,4,ikan kakap bakar segar sangat memuaskan,2026-11-18
+F016,O1668,4,lobster bakar istimewa sangat memuaskan,2026-11-19
+F017,O1444,5,es kelapa muda segar bakal balik lagi,2026-11-16
+F018,O1566,5,nasi liwet gurih recommended,2026-11-10
+F019,O1304,5,sambal terasi pedas pas sangat memuaskan,2026-11-21
+F020,O1703,5,sambal terasi pedas pas bakal balik lagi,2026-11-23
+F021,O1303,5,cumi bakar empuk sangat memuaskan,2026-11-21
+F022,O1526,2,udang kurang segar mohon diperbaiki,2026-11-13
+F023,O1214,4,tempat bersih dan nyaman mantap,2026-11-15
+F024,O1253,4,tempat bersih dan nyaman mantap,2026-11-21
+F025,O1593,4,es kelapa muda segar recommended,2026-11-10
+F026,O1405,5,kerang bakar segar bakal balik lagi,2026-11-13
+F027,O1132,4,cumi bakar empuk bakal balik lagi,2026-11-10
+F028,O1004,2,pesanan lama mohon diperbaiki,2026-11-14
+F029,O1534,4,pelayanan ramah mantap,2026-11-14
+F030,O1230,4,ikan kakap bakar segar recommended,2026-11-20
+F031,O1065,4,pelayanan ramah recommended,2026-11-18
+F032,O1152,5,kerang bakar segar recommended,2026-11-21
+F033,O1343,4,kepiting saus padang mantap bakal balik lagi,2026-11-10
+F034,O1296,5,cumi bakar empuk mantap,2026-11-13
+F035,O1581,4,tempat bersih dan nyaman recommended,2026-11-22
+F036,O1453,5,lobster bakar istimewa bakal balik lagi,2026-11-10
+F037,O1295,4,udang bakar madu enak recommended,2026-11-15
+F038,O1594,5,es kelapa muda segar recommended,2026-11-15
+F039,O1165,4,harga bersahabat sangat memuaskan,2026-11-23
+F040,O1434,4,pelayanan ramah bakal balik lagi,2026-11-10
+F041,O1683,5,es kelapa muda segar mantap,2026-11-22
+F042,O1721,5,udang bakar madu enak recommended,2026-11-10
+F043,O1029,5,cumi bakar empuk bakal balik lagi,2026-11-11
+F044,O1781,4,cumi bakar empuk bakal balik lagi,2026-11-21
+F045,O1730,2,meja penuh mohon diperbaiki,2026-11-21
+F046,O1002,4,harga bersahabat mantap,2026-11-14
+F047,O1058,5,udang bakar madu enak recommended,2026-11-23
+F048,O1289,5,kepiting saus padang mantap recommended,2026-11-12
+F049,O1304,4,nasi liwet gurih recommended,2026-11-12
+F050,O1455,5,cumi bakar empuk mantap,2026-11-16
+F051,O1191,4,udang bakar madu enak mantap,2026-11-14
+F052,O1618,5,sambal terasi pedas pas bakal balik lagi,2026-11-21
+F053,O1475,2,ikan agak gosong mohon diperbaiki,2026-11-11
+F054,O1093,5,udang bakar madu enak sangat memuaskan,2026-11-10
+F055,O1434,5,kerang bakar segar sangat memuaskan,2026-11-14
+F056,O1159,3,boleh dicoba harga masih wajar,2026-11-21
+F057,O1474,4,lobster bakar istimewa mantap,2026-11-10
+F058,O1193,4,cumi bakar empuk mantap,2026-11-20
+F059,O1055,5,ikan kakap bakar segar recommended,2026-11-11
+F060,O1502,5,harga bersahabat mantap,2026-11-15
+F061,O1010,4,ikan kakap bakar segar bakal balik lagi,2026-11-12
+F062,O1134,5,es kelapa muda segar mantap,2026-11-12
+F063,O1530,5,es kelapa muda segar sangat memuaskan,2026-11-19
+F064,O1068,4,tempat bersih dan nyaman recommended,2026-11-15
+F065,O1680,4,kerang bakar segar bakal balik lagi,2026-11-15
+F066,O1237,4,ikan kakap bakar segar bakal balik lagi,2026-11-16
+F067,O1376,5,kerang bakar segar sangat memuaskan,2026-11-20
+F068,O1630,5,nasi liwet gurih mantap,2026-11-11
+F069,O1563,4,nasi liwet gurih sangat memuaskan,2026-11-13
+F070,O1369,5,kerang bakar segar mantap,2026-11-22
+F071,O1619,5,harga bersahabat recommended,2026-11-20
+F072,O1062,1,ikan agak gosong mohon diperbaiki,2026-11-23
+F073,O1551,3,lumayan harga masih wajar,2026-11-21
+F074,O1121,4,kepiting saus padang mantap mantap,2026-11-22
+F075,O1688,5,kepiting saus padang mantap recommended,2026-11-15
+F076,O1787,5,cumi bakar empuk sangat memuaskan,2026-11-14
+F077,O1557,4,udang bakar madu enak recommended,2026-11-16
+F078,O1717,5,es kelapa muda segar recommended,2026-11-19
+F079,O1280,4,udang bakar madu enak recommended,2026-11-17
+F080,O1684,4,kerang bakar segar bakal balik lagi,2026-11-16
+F081,O1035,5,es kelapa muda segar recommended,2026-11-10
+F082,O1353,1,sambal kurang pedas mohon diperbaiki,2026-11-17
+F083,O1730,2,sambal kurang pedas kecewa sedikit,2026-11-19
+F084,O1518,3,cukup enak tapi pelayanan oke,2026-11-14
+F085,O1233,4,cumi bakar empuk recommended,2026-11-17
+F086,O1044,5,kerang bakar segar sangat memuaskan,2026-11-20
+F087,O1467,4,sambal terasi pedas pas sangat memuaskan,2026-11-12
+F088,O1507,4,kepiting saus padang mantap sangat memuaskan,2026-11-19
+F089,O1130,4,cumi bakar empuk mantap,2026-11-21
+F090,O1562,5,pelayanan ramah mantap,2026-11-16
+F091,O1276,4,cumi bakar empuk sangat memuaskan,2026-11-21
+F092,O1224,4,kerang bakar segar bakal balik lagi,2026-11-23
+F093,O1241,5,ikan kakap bakar segar bakal balik lagi,2026-11-12
+F094,O1725,4,udang bakar madu enak bakal balik lagi,2026-11-19
+F095,O1676,4,tempat bersih dan nyaman mantap,2026-11-12
+F096,O1417,4,tempat bersih dan nyaman recommended,2026-11-16
+F097,O1395,5,cumi bakar empuk mantap,2026-11-20
+F098,O1046,5,sambal terasi pedas pas mantap,2026-11-21
+F099,O1573,4,kerang bakar segar mantap,2026-11-23
+F100,O1742,5,nasi liwet gurih sangat memuaskan,2026-11-17
+F101,O1006,5,udang bakar madu enak sangat memuaskan,2026-11-14
+F102,O1395,4,pelayanan ramah mantap,2026-11-21
+F103,O1773,4,kerang bakar segar bakal balik lagi,2026-11-17
+F104,O1600,5,kerang bakar segar mantap,2026-11-17
+F105,O1060,5,sambal terasi pedas pas mantap,2026-11-13
+F106,O1748,5,kepiting saus padang mantap recommended,2026-11-23
+F107,O1592,4,kepiting saus padang mantap bakal balik lagi,2026-11-16
+F108,O1387,4,nasi liwet gurih recommended,2026-11-23
+F109,O1204,4,sambal terasi pedas pas mantap,2026-11-21
+F110,O1703,4,es kelapa muda segar mantap,2026-11-19
+F111,O1332,5,nasi liwet gurih recommended,2026-11-14
+F112,O1634,4,udang bakar madu enak recommended,2026-11-21
+F113,O1458,4,sambal terasi pedas pas mantap,2026-11-23
+F114,O1201,1,es kelapa kurang dingin mohon diperbaiki,2026-11-20
+F115,O1553,5,harga bersahabat recommended,2026-11-11
+F116,O1480,5,tempat bersih dan nyaman recommended,2026-11-15
+F117,O1584,4,pelayanan ramah recommended,2026-11-11
+F118,O1629,4,udang bakar madu enak sangat memuaskan,2026-11-20
+F119,O1210,4,pelayanan ramah recommended,2026-11-17
+F120,O1508,5,harga bersahabat sangat memuaskan,2026-11-20
+F121,O1393,5,es kelapa muda segar mantap,2026-11-19
+F122,O1050,4,nasi liwet gurih mantap,2026-11-13
+F123,O1769,4,es kelapa muda segar recommended,2026-11-10
+F124,O1480,5,cumi bakar empuk sangat memuaskan,2026-11-11
+F125,O1596,5,nasi liwet gurih bakal balik lagi,2026-11-15
+F126,O1261,3,boleh dicoba tapi pelayanan oke,2026-11-12
+F127,O1152,3,lumayan harga masih wajar,2026-11-13
+F128,O1202,4,nasi liwet gurih mantap,2026-11-12
+F129,O1708,4,kerang bakar segar sangat memuaskan,2026-11-11
+F130,O1142,4,cumi bakar empuk mantap,2026-11-11
+F131,O1106,5,lobster bakar istimewa mantap,2026-11-14
+F132,O1579,4,harga bersahabat sangat memuaskan,2026-11-19
+F133,O1608,5,cumi bakar empuk recommended,2026-11-22
+F134,O1403,4,sambal terasi pedas pas mantap,2026-11-22
+F135,O1172,4,udang bakar madu enak bakal balik lagi,2026-11-18
+F136,O1591,4,udang bakar madu enak mantap,2026-11-16
+F137,O1278,4,es kelapa muda segar bakal balik lagi,2026-11-14
+F138,O1503,5,ikan kakap bakar segar mantap,2026-11-18
+F139,O1698,4,kepiting saus padang mantap recommended,2026-11-23
+F140,O1076,5,es kelapa muda segar recommended,2026-11-21
+F141,O1640,4,ikan kakap bakar segar sangat memuaskan,2026-11-16
+F142,O1071,4,udang bakar madu enak mantap,2026-11-18
+F143,O1071,2,sambal kurang pedas kecewa sedikit,2026-11-23
+F144,O1130,3,rasa standar harga masih wajar,2026-11-17
+F145,O1505,5,pelayanan ramah bakal balik lagi,2026-11-10
+F146,O1474,4,sambal terasi pedas pas mantap,2026-11-23
+F147,O1549,4,es kelapa muda segar bakal balik lagi,2026-11-17
+F148,O1530,5,tempat bersih dan nyaman recommended,2026-11-18
+F149,O1461,5,sambal terasi pedas pas bakal balik lagi,2026-11-16
+F150,O1344,5,kerang bakar segar recommended,2026-11-11
+F151,O1102,4,tempat bersih dan nyaman bakal balik lagi,2026-11-15
+F152,O1141,3,biasa saja harga masih wajar,2026-11-19
+F153,O1560,5,pelayanan ramah recommended,2026-11-16
+F154,O1786,5,harga bersahabat bakal balik lagi,2026-11-20
+F155,O1077,4,cumi bakar empuk mantap,2026-11-19
+F156,O1361,4,kerang bakar segar mantap,2026-11-22
+F157,O1462,4,nasi liwet gurih recommended,2026-11-12
+F158,O1032,4,kerang bakar segar sangat memuaskan,2026-11-15
+F159,O1372,2,es kelapa kurang dingin kecewa sedikit,2026-11-23
+F160,O1273,5,tempat bersih dan nyaman recommended,2026-11-15
+F161,O1078,4,nasi liwet gurih bakal balik lagi,2026-11-15
+F162,O1015,3,boleh dicoba tapi pelayanan oke,2026-11-11
+F163,O1680,5,es kelapa muda segar sangat memuaskan,2026-11-10
+F164,O1227,4,kerang bakar segar recommended,2026-11-21
+F165,O1560,4,ikan kakap bakar segar sangat memuaskan,2026-11-13
+F166,O1128,4,ikan kakap bakar segar recommended,2026-11-11
+F167,O1730,5,pelayanan ramah recommended,2026-11-23
+F168,O1557,4,pelayanan ramah mantap,2026-11-23
+F169,O1280,3,rasa standar harga masih wajar,2026-11-13
+F170,O1312,5,cumi bakar empuk recommended,2026-11-14
+F171,O1386,5,udang bakar madu enak mantap,2026-11-18
+F172,O1047,4,kerang bakar segar recommended,2026-11-19
+F173,O1724,5,harga bersahabat mantap,2026-11-20
+F174,O1297,4,pelayanan ramah sangat memuaskan,2026-11-13
+F175,O1646,2,udang kurang segar mohon diperbaiki,2026-11-19
+F176,O1629,4,sambal terasi pedas pas mantap,2026-11-22
+F177,O1626,4,udang bakar madu enak sangat memuaskan,2026-11-20
+F178,O1015,4,lobster bakar istimewa bakal balik lagi,2026-11-16
+F179,O1354,4,pelayanan ramah mantap,2026-11-12
+F180,O1471,5,sambal terasi pedas pas recommended,2026-11-12
+F181,O1348,5,cumi bakar empuk recommended,2026-11-15
+F182,O1688,3,biasa saja harga masih wajar,2026-11-12
+F183,O1419,5,pelayanan ramah sangat memuaskan,2026-11-23
+F184,O1785,3,rasa standar harga masih wajar,2026-11-10
+F185,O1485,5,nasi liwet gurih bakal balik lagi,2026-11-22
+F186,O1548,5,pelayanan ramah mantap,2026-11-11
+F187,O1595,5,lobster bakar istimewa recommended,2026-11-23
+F188,O1556,5,ikan kakap bakar segar recommended,2026-11-13
+F189,O1132,4,lobster bakar istimewa bakal balik lagi,2026-11-10
+F190,O1267,3,biasa saja harga masih wajar,2026-11-20
+F191,O1245,4,tempat bersih dan nyaman bakal balik lagi,2026-11-14
+F192,O1008,2,antrean panjang mohon diperbaiki,2026-11-21
+F193,O1511,5,udang bakar madu enak recommended,2026-11-18
+F194,O1406,5,harga bersahabat recommended,2026-11-18
+F195,O1770,4,lobster bakar istimewa mantap,2026-11-22
+F196,O1595,3,cukup enak harga masih wajar,2026-11-20
+F197,O1749,5,cumi bakar empuk bakal balik lagi,2026-11-17
+F198,O1321,4,ikan kakap bakar segar mantap,2026-11-12
+F199,O1699,5,tempat bersih dan nyaman recommended,2026-11-23
+F200,O1732,5,kepiting saus padang mantap recommended,2026-11-12
+F201,O1645,1,pelayanan lambat mohon diperbaiki,2026-11-16
+F202,O1290,4,tempat bersih dan nyaman mantap,2026-11-19
+F203,O1389,4,sambal terasi pedas pas bakal balik lagi,2026-11-18
+F204,O1306,4,pelayanan ramah sangat memuaskan,2026-11-17
+F205,O1269,4,sambal terasi pedas pas mantap,2026-11-13
+F206,O1429,4,pelayanan ramah recommended,2026-11-14
+F207,O1132,5,sambal terasi pedas pas bakal balik lagi,2026-11-15
+F208,O1674,5,pelayanan ramah mantap,2026-11-20
+F209,O1234,4,ikan kakap bakar segar bakal balik lagi,2026-11-18
+F210,O1095,5,tempat bersih dan nyaman recommended,2026-11-23
+F211,O1081,4,sambal terasi pedas pas bakal balik lagi,2026-11-11
+F212,O1296,5,ikan kakap bakar segar mantap,2026-11-16
+F213,O1283,5,harga bersahabat mantap,2026-11-23
+F214,O1561,2,ikan agak gosong mohon diperbaiki,2026-11-13
+F215,O1098,5,cumi bakar empuk recommended,2026-11-17
+F216,O1694,1,es kelapa kurang dingin kecewa sedikit,2026-11-13
+F217,O1105,5,cumi bakar empuk recommended,2026-11-12
+F218,O1593,5,ikan kakap bakar segar bakal balik lagi,2026-11-22
+F219,O1633,5,pelayanan ramah recommended,2026-11-23
+F220,O1768,5,ikan kakap bakar segar bakal balik lagi,2026-11-15
+F221,O1476,3,rasa standar harga masih wajar,2026-11-20
+F222,O1363,1,parkir sempit kecewa sedikit,2026-11-22
+F223,O1056,5,udang bakar madu enak bakal balik lagi,2026-11-15
+F224,O1184,4,pelayanan ramah bakal balik lagi,2026-11-18
+F225,O1260,4,nasi liwet gurih mantap,2026-11-18
+F226,O1440,5,cumi bakar empuk bakal balik lagi,2026-11-17
+F227,O1183,5,sambal terasi pedas pas mantap,2026-11-14
+F228,O1690,5,cumi bakar empuk bakal balik lagi,2026-11-20
+F229,O1277,3,boleh dicoba harga masih wajar,2026-11-11
+F230,O1432,5,es kelapa muda segar bakal balik lagi,2026-11-13
+F231,O1764,4,harga bersahabat sangat memuaskan,2026-11-15
+F232,O1761,5,ikan kakap bakar segar sangat memuaskan,2026-11-12
+F233,O1652,4,pelayanan ramah bakal balik lagi,2026-11-12
+F234,O1177,5,lobster bakar istimewa mantap,2026-11-13
+F235,O1008,4,udang bakar madu enak mantap,2026-11-15
+F236,O1457,4,kepiting saus padang mantap sangat memuaskan,2026-11-22
+F237,O1527,5,kepiting saus padang mantap sangat memuaskan,2026-11-11
+F238,O1680,4,lobster bakar istimewa mantap,2026-11-11
+F239,O1364,4,pelayanan ramah bakal balik lagi,2026-11-10
+F240,O1047,5,tempat bersih dan nyaman recommended,2026-11-13
+F241,O1525,5,nasi liwet gurih sangat memuaskan,2026-11-11
+F242,O1754,5,ikan kakap bakar segar mantap,2026-11-17
+F243,O1756,5,es kelapa muda segar recommended,2026-11-14
+F244,O1627,1,pesanan lama mohon diperbaiki,2026-11-11
+F245,O1372,4,kepiting saus padang mantap mantap,2026-11-12
+F246,O1169,5,es kelapa muda segar mantap,2026-11-17
+F247,O1253,4,pelayanan ramah recommended,2026-11-14
+F248,O1303,4,ikan kakap bakar segar bakal balik lagi,2026-11-17
+F249,O1471,3,rasa standar harga masih wajar,2026-11-22
+F250,O1161,4,es kelapa muda segar mantap,2026-11-22
+F251,O1131,5,pelayanan ramah bakal balik lagi,2026-11-14
+F252,O1002,2,antrean panjang kecewa sedikit,2026-11-18
+F253,O1108,4,udang bakar madu enak sangat memuaskan,2026-11-13
+F254,O1175,4,es kelapa muda segar mantap,2026-11-20
+F255,O1428,4,harga bersahabat sangat memuaskan,2026-11-12
+F256,O1281,5,tempat bersih dan nyaman sangat memuaskan,2026-11-20
+F257,O1107,5,kerang bakar segar sangat memuaskan,2026-11-13
+F258,O1265,4,nasi liwet gurih recommended,2026-11-13
+F259,O1297,4,lobster bakar istimewa sangat memuaskan,2026-11-11
+F260,O1245,4,ikan kakap bakar segar mantap,2026-11-21
+F261,O1386,4,harga bersahabat sangat memuaskan,2026-11-16
+F262,O1715,4,sambal terasi pedas pas bakal balik lagi,2026-11-16
+F263,O1016,5,cumi bakar empuk sangat memuaskan,2026-11-10
+F264,O1148,4,lobster bakar istimewa bakal balik lagi,2026-11-12
+F265,O1474,2,sambal kurang pedas mohon diperbaiki,2026-11-19
+F266,O1442,5,harga bersahabat recommended,2026-11-14
+F267,O1475,4,harga bersahabat bakal balik lagi,2026-11-13
+F268,O1502,5,es kelapa muda segar sangat memuaskan,2026-11-21
+F269,O1695,4,kerang bakar segar recommended,2026-11-10
+F270,O1217,4,nasi liwet gurih sangat memuaskan,2026-11-17
+F271,O1670,4,pelayanan ramah mantap,2026-11-23
+F272,O1646,5,lobster bakar istimewa recommended,2026-11-20
+F273,O1450,5,harga bersahabat bakal balik lagi,2026-11-14
+F274,O1028,2,pelayanan lambat mohon diperbaiki,2026-11-21
+F275,O1736,5,pelayanan ramah recommended,2026-11-20
+F276,O1454,4,kepiting saus padang mantap bakal balik lagi,2026-11-19
+F277,O1307,5,nasi liwet gurih bakal balik lagi,2026-11-21
+F278,O1594,5,kerang bakar segar mantap,2026-11-18
+F279,O1440,3,lumayan tapi pelayanan oke,2026-11-17
+F280,O1108,4,udang bakar madu enak mantap,2026-11-14
+F281,O1566,4,pelayanan ramah sangat memuaskan,2026-11-14
+F282,O1122,5,ikan kakap bakar segar bakal balik lagi,2026-11-21
+F283,O1416,5,kerang bakar segar sangat memuaskan,2026-11-18
+F284,O1478,4,es kelapa muda segar bakal balik lagi,2026-11-21
+F285,O1111,4,tempat bersih dan nyaman bakal balik lagi,2026-11-21
+F286,O1134,4,udang bakar madu enak bakal balik lagi,2026-11-21
+F287,O1606,5,sambal terasi pedas pas bakal balik lagi,2026-11-18
+F288,O1497,5,kerang bakar segar mantap,2026-11-11
+F289,O1270,3,cukup enak harga masih wajar,2026-11-11
+F290,O1379,4,ikan kakap bakar segar recommended,2026-11-23
+F291,O1643,4,harga bersahabat sangat memuaskan,2026-11-14
+F292,O1422,4,kerang bakar segar mantap,2026-11-13
+F293,O1743,4,tempat bersih dan nyaman recommended,2026-11-12
+F294,O1038,3,lumayan harga masih wajar,2026-11-19
+F295,O1400,4,cumi bakar empuk bakal balik lagi,2026-11-21
+F296,O1681,5,ikan kakap bakar segar bakal balik lagi,2026-11-21
+F297,O1194,1,pesanan lama kecewa sedikit,2026-11-22
+F298,O1770,5,kepiting saus padang mantap mantap,2026-11-10
+F299,O1214,3,cukup enak harga masih wajar,2026-11-18
+F300,O1638,5,kepiting saus padang mantap mantap,2026-11-14
