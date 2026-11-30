@@ -117,8 +117,3 @@ tepat waktu ≥90%).
 
 primary biru laut dalam `#0B4F6C`, secondary oranye bara `#E76F51`, success `#2A9D8F`,
 warning kuning `#E9C46A`, danger merah `#C1121F`, netral krem pasir `#FFF8E7`.
-
-## Yang belum teruji
-- Dashboard baru diuji dengan `streamlit run` singkat (timeout) di VM ini, bukan dipakai
-  interaktif penuh di browser — lihat ringkasan verifikasi dari agen.
-- Belum diuji di laptop TINA (Windows) — jalankan langkah di atas di venv.
