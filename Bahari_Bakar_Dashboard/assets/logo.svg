@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120">
-  <rect width="400" height="120" rx="16" fill="#FFF8E7"/>
-  <circle cx="60" cy="60" r="42" fill="#0B4F6C"/>
-  <path d="M35 62 q12 -14 25 0 t25 0" stroke="#E76F51" stroke-width="5" fill="none" stroke-linecap="round"/>
-  <path d="M35 74 q12 -14 25 0 t25 0" stroke="#2A9D8F" stroke-width="5" fill="none" stroke-linecap="round"/>
-  <text x="120" y="58" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#0B4F6C">Bahari Bakar</text>
-  <text x="120" y="88" font-family="sans-serif" font-size="14" fill="#555">Segar dari Laut, Nikmat Dibakar</text>
-</svg>
